@@ -1,0 +1,5 @@
+  File "/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack/node.py", line 1
+    \#!/usr/bin/env python3
+     ^
+SyntaxError: unexpected character after line continuation character
+

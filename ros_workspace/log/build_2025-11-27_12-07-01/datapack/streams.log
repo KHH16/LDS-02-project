@@ -1,0 +1,37 @@
+[0.313s] Invoking command in '/home/shin/ros_workspace/datapack': PYTHONPATH=/home/shin/ros_workspace/build/datapack/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/datapack build --build-base /home/shin/ros_workspace/build/datapack/build install --record /home/shin/ros_workspace/build/datapack/install.log --single-version-externally-managed install_data
+[0.435s] running egg_info
+[0.435s] creating ../build/datapack/datapack.egg-info
+[0.435s] writing ../build/datapack/datapack.egg-info/PKG-INFO
+[0.436s] writing dependency_links to ../build/datapack/datapack.egg-info/dependency_links.txt
+[0.436s] writing entry points to ../build/datapack/datapack.egg-info/entry_points.txt
+[0.436s] writing requirements to ../build/datapack/datapack.egg-info/requires.txt
+[0.436s] writing top-level names to ../build/datapack/datapack.egg-info/top_level.txt
+[0.436s] writing manifest file '../build/datapack/datapack.egg-info/SOURCES.txt'
+[0.437s] reading manifest file '../build/datapack/datapack.egg-info/SOURCES.txt'
+[0.437s] writing manifest file '../build/datapack/datapack.egg-info/SOURCES.txt'
+[0.437s] running build
+[0.437s] running build_py
+[0.437s] creating /home/shin/ros_workspace/build/datapack/build
+[0.437s] creating /home/shin/ros_workspace/build/datapack/build/lib
+[0.437s] creating /home/shin/ros_workspace/build/datapack/build/lib/datapack
+[0.437s] copying datapack/node.py -> /home/shin/ros_workspace/build/datapack/build/lib/datapack
+[0.437s] copying datapack/__init__.py -> /home/shin/ros_workspace/build/datapack/build/lib/datapack
+[0.437s] running install
+[0.437s] running install_lib
+[0.438s] creating /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack
+[0.438s] copying /home/shin/ros_workspace/build/datapack/build/lib/datapack/node.py -> /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack
+[0.438s] copying /home/shin/ros_workspace/build/datapack/build/lib/datapack/__init__.py -> /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack
+[0.438s] byte-compiling /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack/node.py to node.cpython-310.pyc
+[0.439s] byte-compiling /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack/__init__.py to __init__.cpython-310.pyc
+[0.439s] running install_data
+[0.439s] creating /home/shin/ros_workspace/install/datapack/share/ament_index
+[0.439s] creating /home/shin/ros_workspace/install/datapack/share/ament_index/resource_index
+[0.439s] creating /home/shin/ros_workspace/install/datapack/share/ament_index/resource_index/packages
+[0.439s] copying resource/datapack -> /home/shin/ros_workspace/install/datapack/share/ament_index/resource_index/packages
+[0.439s] copying package.xml -> /home/shin/ros_workspace/install/datapack/share/datapack
+[0.439s] running install_egg_info
+[0.440s] Copying ../build/datapack/datapack.egg-info to /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack-0.0.0-py3.10.egg-info
+[0.440s] running install_scripts
+[0.451s] Installing node script to /home/shin/ros_workspace/install/datapack/lib/datapack
+[0.451s] writing list of installed files to '/home/shin/ros_workspace/build/datapack/install.log'
+[0.462s] Invoked command in '/home/shin/ros_workspace/datapack' returned '0': PYTHONPATH=/home/shin/ros_workspace/build/datapack/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/datapack build --build-base /home/shin/ros_workspace/build/datapack/build install --record /home/shin/ros_workspace/build/datapack/install.log --single-version-externally-managed install_data

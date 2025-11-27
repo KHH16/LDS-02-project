@@ -1,0 +1,27 @@
+[0.332s] Invoking command in '/home/shin/ros_workspace/datapack': PYTHONPATH=/home/shin/ros_workspace/build/datapack/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/datapack build --build-base /home/shin/ros_workspace/build/datapack/build install --record /home/shin/ros_workspace/build/datapack/install.log --single-version-externally-managed install_data
+[0.455s] running egg_info
+[0.455s] writing ../build/datapack/datapack.egg-info/PKG-INFO
+[0.455s] writing dependency_links to ../build/datapack/datapack.egg-info/dependency_links.txt
+[0.455s] writing entry points to ../build/datapack/datapack.egg-info/entry_points.txt
+[0.455s] writing requirements to ../build/datapack/datapack.egg-info/requires.txt
+[0.455s] writing top-level names to ../build/datapack/datapack.egg-info/top_level.txt
+[0.456s] reading manifest file '../build/datapack/datapack.egg-info/SOURCES.txt'
+[0.457s] writing manifest file '../build/datapack/datapack.egg-info/SOURCES.txt'
+[0.457s] running build
+[0.457s] running build_py
+[0.457s] running install
+[0.457s] running install_lib
+[0.457s] byte-compiling /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack/node.py to node.cpython-310.pyc
+[0.458s] running install_data
+[0.458s] running install_egg_info
+[0.458s]   File "/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack/node.py", line 1
+[0.458s]     \#!/usr/bin/env python3
+[0.458s]      ^
+[0.458s] SyntaxError: unexpected character after line continuation character
+[0.458s] 
+[0.458s] removing '/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack-0.0.0-py3.10.egg-info' (and everything under it)
+[0.459s] Copying ../build/datapack/datapack.egg-info to /home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages/datapack-0.0.0-py3.10.egg-info
+[0.459s] running install_scripts
+[0.470s] Installing node script to /home/shin/ros_workspace/install/datapack/lib/datapack
+[0.470s] writing list of installed files to '/home/shin/ros_workspace/build/datapack/install.log'
+[0.481s] Invoked command in '/home/shin/ros_workspace/datapack' returned '0': PYTHONPATH=/home/shin/ros_workspace/build/datapack/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shin/ros_workspace/install/datapack/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/datapack build --build-base /home/shin/ros_workspace/build/datapack/build install --record /home/shin/ros_workspace/build/datapack/install.log --single-version-externally-managed install_data
